@@ -1,0 +1,7 @@
+slug: xml-sqli
+title: XML SQLi
+category: sql injection
+difficulty: medium
+points: 300
+codec: xorb64
+repo_url: https://github.com/sparflag/xml-sqli
